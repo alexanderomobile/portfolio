@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 534" role="img" aria-label="AutoFunnel support assistant architecture">
+  <defs><marker id="arrow" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#57606a"/></marker></defs>
+  <rect width="960" height="534" fill="#f6f8fa"/>
+  <text x="480" y="34" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" font-weight="bold" fill="#24292f">AutoFunnel AI Support Assistant</text>
+  <text x="480" y="56" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#57606a">Question → secrets masked → hybrid search → answer from the docs only → link checked by code</text>
+  <rect x="24" y="74" width="912" height="136" rx="10" fill="#ffffff" stroke="#d0d7de"/>
+  <text x="38" y="93" font-family="Arial,sans-serif" font-size="11" font-weight="bold" fill="#57606a">QUESTION</text>
+  <rect x="40" y="104" width="269" height="92" rx="8" fill="#24292f"/>
+  <text x="175" y="128" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" font-weight="bold" fill="#fff">Telegram bot</text>
+  <text x="175" y="148" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" fill="#d0d7de">example buttons</text>
+  <text x="175" y="163" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" fill="#d0d7de">remembers 2 exchanges</text>
+  <line x1="311" y1="150" x2="343" y2="150" stroke="#57606a" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="345" y="104" width="269" height="92" rx="8" fill="#1f883d"/>
+  <text x="480" y="128" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" font-weight="bold" fill="#fff">Masking</text>
+  <text x="480" y="148" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" fill="#d2f0dc">tokens · keys · passwords</text>
+  <text x="480" y="163" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" fill="#d2f0dc">emails · phone numbers</text>
+  <line x1="617" y1="150" x2="649" y2="150" stroke="#57606a" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="651" y="104" width="269" height="92" rx="8" fill="#24292f"/>
+  <text x="785" y="128" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" font-weight="bold" fill="#fff">Query rewriting</text>
+  <text x="785" y="148" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" fill="#d0d7de">1-4 queries in the</text>
+  <text x="785" y="163" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" fill="#d0d7de">language of the docs</text>
+  <rect x="24" y="224" width="912" height="136" rx="10" fill="#ffffff" stroke="#d0d7de"/>
+  <text x="38" y="243" font-family="Arial,sans-serif" font-size="11" font-weight="bold" fill="#57606a">ANSWER</text>
+  <rect x="40" y="254" width="193" height="92" rx="8" fill="#0969da"/>
+  <text x="136" y="278" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" font-weight="bold" fill="#fff">Hybrid search</text>
+  <text x="136" y="298" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" fill="#cfe3fb">vector + BM25</text>
+  <text x="136" y="313" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" fill="#cfe3fb">Russian morphology</text>
+  <line x1="235" y1="300" x2="267" y2="300" stroke="#57606a" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="269" y="254" width="193" height="92" rx="8" fill="#0969da"/>
+  <text x="366" y="278" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" font-weight="bold" fill="#fff">Model answer</text>
+  <text x="366" y="298" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" fill="#cfe3fb">found chunks only</text>
+  <text x="366" y="313" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" fill="#cfe3fb">up to 10 chunks</text>
+  <line x1="464" y1="300" x2="496" y2="300" stroke="#57606a" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="498" y="254" width="193" height="92" rx="8" fill="#1f883d"/>
+  <text x="594" y="278" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" font-weight="bold" fill="#fff">Link check</text>
+  <text x="594" y="298" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" fill="#d2f0dc">code compares the source</text>
+  <text x="594" y="313" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" fill="#d2f0dc">with retrieved sections</text>
+  <line x1="693" y1="300" x2="725" y2="300" stroke="#57606a" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="727" y="254" width="193" height="92" rx="8" fill="#0969da"/>
+  <text x="824" y="278" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" font-weight="bold" fill="#fff">Buttons</text>
+  <text x="824" y="298" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" fill="#cfe3fb">Helped</text>
+  <text x="824" y="313" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" fill="#cfe3fb">Need a person</text>
+  <rect x="24" y="374" width="912" height="136" rx="10" fill="#ffffff" stroke="#d0d7de"/>
+  <text x="38" y="393" font-family="Arial,sans-serif" font-size="11" font-weight="bold" fill="#57606a">RELIABILITY</text>
+  <rect x="40" y="404" width="269" height="92" rx="8" fill="#57606a"/>
+  <text x="175" y="428" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" font-weight="bold" fill="#fff">Model chain</text>
+  <text x="175" y="448" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" fill="#e6e9ec">main → backup</text>
+  <text x="175" y="463" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" fill="#e6e9ec">→ own Gemma on GPU</text>
+  <rect x="345" y="404" width="269" height="92" rx="8" fill="#57606a"/>
+  <text x="480" y="428" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" font-weight="bold" fill="#fff">Search without API</text>
+  <text x="480" y="448" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" fill="#e6e9ec">embeddings down?</text>
+  <text x="480" y="463" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" fill="#e6e9ec">keyword search goes on</text>
+  <rect x="651" y="404" width="269" height="92" rx="8" fill="#57606a"/>
+  <text x="785" y="428" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" font-weight="bold" fill="#fff">Log</text>
+  <text x="785" y="448" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" fill="#e6e9ec">written after masking</text>
+  <text x="785" y="463" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" fill="#e6e9ec">hash instead of user id</text>
+</svg>
