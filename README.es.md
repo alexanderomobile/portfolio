@@ -16,6 +16,7 @@ Portafolio público en tres idiomas.
 | [AutoFunnel](case-studies/es/10-autofunnel.md) | Sustituye siete integraciones por un solo panel: el embudo se dibuja con el ratón y funciona igual en siete mensajeros; el dinero va directo al propietario. |
 | [AI Development Platform](case-studies/es/15-ai-dev-platform.md) | El desarrollo avanza mientras el propietario hace otra cosa: el agente toma tareas por ventanas de límite, se verifica con tests y dice claramente qué no se comprobó. |
 | [Asistente de soporte con IA de AutoFunnel](case-studies/es/18-autofunnel-support-assistant.md) | Una pregunta habitual se resuelve en segundos con un enlace a la sección de la documentación; lo que no está allí pasa a una persona. |
+| [Bot de tarjetas de cumpleaños para RR. HH.](case-studies/es/19-birthday-cards-bot.md) | A RR. HH. le basta un mensaje y pulsar «Publicar»: la tarjeta con el nombre y el cargo bien declinados llega a tiempo al chat común, aunque la generación no esté disponible. |
 | [Optimum Real Estate Bot](case-studies/es/04-optimum-real-estate.md) | Acelera ventas con clientes internacionales; base única y publicación en 13 idiomas. |
 | [Sommelier — maridaje con IA](case-studies/es/16-sommelier.md) | Consejo de nivel sumiller en la web y en el mensajero, y sustituto de un vino agotado en una sola consulta; los precios de compra no llegan al navegador. |
 | [RAG Documentation Assistant](case-studies/es/01-rag-documentation-assistant.md) | Reduce tiempo de búsqueda, alivia soporte y minimiza respuestas sin fuente verificable. |

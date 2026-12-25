@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 684" role="img" aria-label="Birthday cards bot architecture">
+  <defs><marker id="arrow" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#57606a"/></marker></defs>
+  <rect width="960" height="684" fill="#f6f8fa"/>
+  <text x="480" y="34" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" font-weight="bold" fill="#24292f">Birthday Cards Bot</text>
+  <text x="480" y="56" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#57606a">HR message → parsing and declension → poem, background, render → two checks → HR confirms (default) → Telegram and MAX groups</text>
+  <rect x="24" y="74" width="912" height="136" rx="10" fill="#ffffff" stroke="#d0d7de"/>
+  <text x="38" y="93" font-family="Arial,sans-serif" font-size="11" font-weight="bold" fill="#57606a">MESSAGE · Telegram or MAX</text>
+  <rect x="40" y="104" width="269" height="92" rx="8" fill="#24292f"/>
+  <text x="175" y="128" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" font-weight="bold" fill="#fff">HR writes</text>
+  <text x="175" y="148" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" fill="#d0d7de">form · line · free text</text>
+  <text x="175" y="163" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" fill="#d0d7de">several people at once</text>
+  <line x1="311" y1="150" x2="343" y2="150" stroke="#57606a" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="345" y="104" width="269" height="92" rx="8" fill="#0969da"/>
+  <text x="480" y="128" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" font-weight="bold" fill="#fff">Parsing</text>
+  <text x="480" y="148" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" fill="#cfe3fb">rules + local model</text>
+  <text x="480" y="163" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" fill="#cfe3fb">name, date, age, position</text>
+  <line x1="617" y1="150" x2="649" y2="150" stroke="#57606a" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="651" y="104" width="269" height="92" rx="8" fill="#1f883d"/>
+  <text x="785" y="128" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" font-weight="bold" fill="#fff">Declension</text>
+  <text x="785" y="148" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" fill="#d2f0dc">name: accusative case</text>
+  <text x="785" y="163" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" fill="#d2f0dc">position: genitive case</text>
+  <rect x="24" y="224" width="912" height="136" rx="10" fill="#ffffff" stroke="#d0d7de"/>
+  <text x="38" y="243" font-family="Arial,sans-serif" font-size="11" font-weight="bold" fill="#57606a">CARD</text>
+  <rect x="40" y="254" width="193" height="92" rx="8" fill="#0969da"/>
+  <text x="136" y="278" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" font-weight="bold" fill="#fff">Poem</text>
+  <text x="136" y="298" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" fill="#cfe3fb">own GPU or OpenAI</text>
+  <text x="136" y="313" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" fill="#cfe3fb">fallback: 203 poems</text>
+  <line x1="235" y1="300" x2="267" y2="300" stroke="#57606a" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="269" y="254" width="193" height="92" rx="8" fill="#0969da"/>
+  <text x="366" y="278" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" font-weight="bold" fill="#fff">Background</text>
+  <text x="366" y="298" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" fill="#cfe3fb">Z-Image or OpenAI</text>
+  <text x="366" y="313" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" fill="#cfe3fb">fallback: 54 backgrounds</text>
+  <line x1="464" y1="300" x2="496" y2="300" stroke="#57606a" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="498" y="254" width="193" height="92" rx="8" fill="#0969da"/>
+  <text x="594" y="278" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" font-weight="bold" fill="#fff">Render</text>
+  <text x="594" y="298" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" fill="#cfe3fb">Chromium · 1080×1620</text>
+  <text x="594" y="313" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" fill="#cfe3fb">company logo</text>
+  <line x1="693" y1="300" x2="725" y2="300" stroke="#57606a" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="727" y="254" width="193" height="92" rx="8" fill="#1f883d"/>
+  <text x="824" y="278" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" font-weight="bold" fill="#fff">Two checks</text>
+  <text x="824" y="298" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" fill="#d2f0dc">card vs message</text>
+  <text x="824" y="313" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" fill="#d2f0dc">whole message recognized?</text>
+  <text x="824" y="328" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" fill="#d2f0dc">doubt → waits for HR</text>
+  <rect x="24" y="374" width="912" height="136" rx="10" fill="#ffffff" stroke="#d0d7de"/>
+  <text x="38" y="393" font-family="Arial,sans-serif" font-size="11" font-weight="bold" fill="#57606a">PUBLISHING</text>
+  <rect x="40" y="404" width="193" height="92" rx="8" fill="#24292f"/>
+  <text x="136" y="428" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" font-weight="bold" fill="#fff">Draft for HR</text>
+  <text x="136" y="448" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" fill="#d0d7de">default mode</text>
+  <text x="136" y="463" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" fill="#d0d7de">publish · new poem</text>
+  <text x="136" y="478" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" fill="#d0d7de">new background · fix</text>
+  <rect x="269" y="404" width="193" height="92" rx="8" fill="#1f883d"/>
+  <text x="366" y="428" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" font-weight="bold" fill="#fff">Instant mode</text>
+  <text x="366" y="448" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" fill="#d2f0dc">after a trial period</text>
+  <text x="366" y="463" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" fill="#d2f0dc">only cards with no doubts</text>
+  <text x="366" y="478" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" fill="#d2f0dc">copy with Delete button</text>
+  <rect x="498" y="404" width="193" height="92" rx="8" fill="#24292f"/>
+  <text x="594" y="428" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" font-weight="bold" fill="#fff">Scheduler</text>
+  <text x="594" y="448" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" fill="#d0d7de">employee list (.xlsx, .csv)</text>
+  <text x="594" y="463" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" fill="#d0d7de">prepare 08:00 · post 09:00</text>
+  <rect x="727" y="404" width="193" height="92" rx="8" fill="#24292f"/>
+  <text x="824" y="428" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" font-weight="bold" fill="#fff">Groups</text>
+  <text x="824" y="448" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" fill="#d0d7de">Telegram and MAX</text>
+  <text x="824" y="463" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" fill="#d0d7de">filter by company</text>
+  <rect x="24" y="524" width="912" height="136" rx="10" fill="#ffffff" stroke="#d0d7de"/>
+  <text x="38" y="543" font-family="Arial,sans-serif" font-size="11" font-weight="bold" fill="#57606a">PRIVACY AND RELIABILITY</text>
+  <rect x="40" y="554" width="269" height="92" rx="8" fill="#57606a"/>
+  <text x="175" y="578" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" font-weight="bold" fill="#fff">External API gets</text>
+  <text x="175" y="598" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" fill="#e6e9ec">gender · jubilee age · month</text>
+  <text x="175" y="613" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" fill="#e6e9ec">tone · profession only</text>
+  <rect x="345" y="554" width="269" height="92" rx="8" fill="#57606a"/>
+  <text x="480" y="578" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" font-weight="bold" fill="#fff">No blind resend</text>
+  <text x="480" y="598" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" fill="#e6e9ec">unknown result → ask HR</text>
+  <text x="480" y="613" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" fill="#e6e9ec">no duplicates in groups</text>
+  <rect x="651" y="554" width="269" height="92" rx="8" fill="#57606a"/>
+  <text x="785" y="578" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" font-weight="bold" fill="#fff">Own server data</text>
+  <text x="785" y="598" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" fill="#e6e9ec">SQLite · systemd sandbox</text>
+  <text x="785" y="613" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" fill="#e6e9ec">images + PII purged at 90 days</text>
+</svg>
